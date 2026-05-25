@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chittara D | AI/ML Engineer Portfolio</title>
+  <meta name="description" content="Professional portfolio of Chittara D, an AI/ML Engineer and undergraduate student at BMS College of Engineering. Featuring interactive widgets, live project demos, and a custom terminal CLI.">
+  
+  <!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Rubik:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-dot"></div>
+
+  <!-- Background Decorative Blurs -->
+  <div class="bg-blur blur-1"></div>
+  <div class="bg-blur blur-2"></div>
+  <div class="bg-blur blur-3"></div>
+
+  <!-- Navigation -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-icon"><i data-lucide="cpu"></i></span>
+        <span class="logo-text">Chittara<span class="sky-dot">.</span></span>
+      </a>
+      <nav class="desktop-nav">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#interactive-lab" class="nav-link">Interactive Lab</a>
+        <a href="#contact" class="nav-link btn-nav">Contact</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Nav Menu -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#skills" class="mobile-link">Skills</a>
+    <a href="#projects" class="mobile-link">Projects</a>
+    <a href="#interactive-lab" class="mobile-link">Interactive Lab</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+  </div>
+
+  <!-- Main Content -->
+  <main>
+    
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <!-- Neural Network Canvas Particles -->
+      <canvas id="neuralCanvas"></canvas>
+      
+      <div class="hero-content">
+        <div class="hero-badge animate-fade-in">
+          <i data-lucide="sparkles" class="badge-icon"></i>
+          <span>Available for Internships</span>
+        </div>
+        
+        <h1 class="hero-title animate-slide-up">
+          Hi, I am <span class="gradient-text">Chittara D</span><br>
+          <span class="bold-title">AI/ML Engineer</span>
+        </h1>
+        
+        <p class="hero-subtitle animate-slide-up-delayed">
+          Undergraduate student at <strong>BMS College of Engineering</strong> (B.E. in Artificial Intelligence & Machine Learning). 
+          Passionate about building smart, scalable AI solutions, interactive products, and data-driven dashboards.
+        </p>
+        
+        <div class="hero-buttons animate-slide-up-delayed-2">
+          <a href="#projects" class="btn btn-primary">
+            <span>Explore My Work</span>
+            <i data-lucide="arrow-right"></i>
+          </a>
+          <a href="#interactive-lab" class="btn btn-secondary">
+            <span>Play Mini-Quiz</span>
+            <i data-lucide="play"></i>
+          </a>
+        </div>
+        
+        <div class="hero-stats animate-fade-in-delayed">
+          <div class="stat-item">
+            <span class="stat-num">9.35</span>
+            <span class="stat-label">CGPA</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num">GDG</span>
+            <span class="stat-label">Hackathon 3rd Place</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <span class="stat-num">Deloitte</span>
+            <span class="stat-label">Virtual Intern</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="scroll-indicator">
+        <span class="mouse-icon">
+          <span class="mouse-wheel"></span>
+        </span>
+        <span class="scroll-text">Scroll Down</span>
+      </div>
+    </section>
+
+    <!-- About & Terminal Section -->
+    <section class="about-section" id="about">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tagline">Who I Am</span>
+          <h2 class="section-title">About & Profile</h2>
+        </div>
+        
+        <div class="about-grid">
+          <!-- Bio details -->
+          <div class="about-info-card">
+            <div class="profile-card-header">
+              <div class="avatar-mock">CD</div>
+              <div class="profile-meta">
+                <h3>Chittara D</h3>
+                <p>BMS College of Engineering (2024 - 2028)</p>
+              </div>
+            </div>
+            
+            <p class="bio-text">
+              I am a detail-oriented AIML undergraduate with a strong academic foundation and a deep passion for building smart, user-centric software solutions. Proficient in multiple core languages, database systems, and data-science analytics. 
+            </p>
+            
+            <div class="education-timeline">
+              <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                  <h4 class="timeline-title">B.E. in Artificial Intelligence & Machine Learning</h4>
+                  <p class="timeline-inst">BMS College of Engineering</p>
+                  <span class="timeline-date">2024 - 2028 • CGPA 9.35</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="quick-contact-info">
+              <div class="contact-pill">
+                <i data-lucide="mail"></i>
+                <a href="mailto:chittarad06@gmail.com">chittarad06@gmail.com</a>
+              </div>
+              <div class="contact-pill">
+                <i data-lucide="phone"></i>
+                <a href="tel:+918073214415">+91 8073214415</a>
+              </div>
+              <div class="contact-pill">
+                <i data-lucide="map-pin"></i>
+                <span>Bengaluru, India</span>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Terminal CLI Widget -->
+          <div class="terminal-card">
+            <div class="terminal-header">
+              <div class="terminal-buttons">
+                <span class="t-btn t-close"></span>
+                <span class="t-btn t-minimize"></span>
+                <span class="t-btn t-maximize"></span>
+              </div>
+              <span class="terminal-title">student@chittara: ~ (SMS simulator)</span>
+              <div class="terminal-status"><i data-lucide="terminal"></i></div>
+            </div>
+            
+            <div class="terminal-body" id="terminalBody">
+              <div class="terminal-line">Welcome to Chittara's Interactive Terminal v1.0.0.</div>
+              <div class="terminal-line">Reflecting the Student Management System (CLI-based) project.</div>
+              <div class="terminal-line">Type <span class="cmd-highlight">help</span> to view available commands.</div>
+              <br>
+              <div class="terminal-line">
+                <span class="terminal-prompt">chittara-guest$</span>
+                <span class="terminal-input-display"></span>
+                <span class="terminal-cursor"></span>
+              </div>
+            </div>
+            <input type="text" id="terminalHiddenInput" autocomplete="off" spellcheck="false" aria-label="Terminal Input">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills-section" id="skills">
+      <div class="section-container">
+        <div class="section-header center">
+          <span class="section-tagline">My Arsenal</span>
+          <h2 class="section-title">Technical Expertise</h2>
+        </div>
+        
+        <div class="skills-grid">
+          <!-- Languages -->
+          <div class="skill-category-card">
+            <div class="category-icon sky-glow"><i data-lucide="code-2"></i></div>
+            <h3>Programming Languages</h3>
+            <ul class="skill-list">
+              <li>
+                <div class="skill-info"><span>Python</span><span class="skill-percentage">90%</span></div>
+                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 90%"></div></div>
+              </li>
+              <li>
+                <div class="skill-info"><span>C / C++</span><span class="skill-percentage">85%</span></div>
+                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 85%"></div></div>
+              </li>
+              <li>
+                <div class="skill-info"><span>Java</span><span class="skill-percentage">75%</span></div>
+                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 75%"></div></div>
+              </li>
+            </ul>
+          </div>
+          
+          <!-- Web & DB -->
+          <div class="skill-category-card">
+            <div class="category-icon sky-glow"><i data-lucide="database"></i></div>
+            <h3>Web & Databases</h3>
+            <ul class="skill-list">
+              <li>
+                <div class="skill-info"><span>HTML & CSS</span><span class="skill-percentage">85%</span></div>
+                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 85%"></div></div>
+              </li>
+              <li>
+                <div class="skill-info"><span>MySQL</span><span class="skill-percentage">80%</span></div>
+                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 80%"></div></div>
+              </li>
+              <li>
+                <div class="skill-info"><span>MongoDB</span><span class="skill-percentage">70%</span></div>
+                <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 70%"></div></div>
+              </li>
+            </ul>
+          </div>
+          
+          <!-- Tools & Core -->
+          <div class="skill-category-card">
+            <div class="category-icon sky-glow"><i data-lucide="settings"></i></div>
+            <h3>Tools & Core Subjects</h3>
+            <div class="skills-badges">
+              <span class="badge">Git / GitHub</span>
+              <span class="badge">MS Excel</span>
+              <span class="badge">Canva</span>
+              <span class="badge font-bold">Data Structures & Algorithms</span>
+              <span class="badge font-bold">DBMS</span>
+              <span class="badge font-bold">Operating Systems</span>
+              <span class="badge font-bold">Object-Oriented Programming (OOP)</span>
+              <span class="badge font-bold">Computer Networks</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects-section" id="projects">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tagline">My Creations</span>
+          <h2 class="section-title">Projects Showcase</h2>
+        </div>
+        
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <div class="project-card">
+            <div class="project-cover sky-gradient">
+              <i data-lucide="help-circle" class="project-large-icon"></i>
+              <div class="project-tag">Award Winner</div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-badge">Python</span>
+                <span class="project-badge">MySQL</span>
+                <span class="project-badge">HTML</span>
+              </div>
+              <h3>Interactive Quiz & Revision Platform</h3>
+              <p>A web-based platform engineered to help students practice programming & core subject quizzes, featuring dynamic question randomization and live score tracking.</p>
+              
+              <div class="award-mention">
+                <i data-lucide="trophy"></i>
+                <span>Secured <strong>3rd Place</strong> at the GDG BMSCE Hackathon!</span>
+              </div>
+              
+              <div class="project-footer">
+                <a href="#interactive-lab" class="project-link btn-play-quiz">
+                  <span>Try Demo Widget</span>
+                  <i data-lucide="play-circle"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-card">
+            <div class="project-cover sky-gradient-alt">
+              <i data-lucide="calendar" class="project-large-icon"></i>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-badge">Python</span>
+                <span class="project-badge">Excel Data Analysis</span>
+              </div>
+              <h3>Smart Study Planner & Productivity Dashboard</h3>
+              <p>A comprehensive personal productivity dashboard that helps track, analyze, and visualize daily study routines, subject statistics, and target completion metrics.</p>
+              
+              <div class="project-footer">
+                <a href="#study-dashboard-anchor" class="project-link btn-view-dashboard">
+                  <span>View Live Dashboard</span>
+                  <i data-lucide="layout-dashboard"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="project-card">
+            <div class="project-cover sky-gradient-3">
+              <i data-lucide="shield-check" class="project-large-icon"></i>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-badge">Java / Python</span>
+                <span class="project-badge">OOP</span>
+                <span class="project-badge">File Handling</span>
+              </div>
+              <h3>Student Management System (CLI-Based)</h3>
+              <p>A highly reliable, command-line system utilizing advanced Object-Oriented Programming (OOP) concepts and persistent file handling to add, search, update, and manage student records.</p>
+              
+              <div class="project-footer">
+                <a href="#about" class="project-link btn-view-terminal">
+                  <span>Run in CLI Terminal</span>
+                  <i data-lucide="terminal"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Lab Section (Dual Widget Showcase) -->
+    <section class="interactive-lab-section" id="interactive-lab">
+      <div class="section-container">
+        <div class="section-header center">
+          <span class="section-tagline">Hands-On Demos</span>
+          <h2 class="section-title">Interactive Lab & Widgets</h2>
+          <p class="section-desc">Experience fully functional, visual simulations of Chittara's core projects directly inside this website.</p>
+        </div>
+        
+        <div class="lab-grid">
+          <!-- Widget 1: The Interactive Quiz Platform -->
+          <div class="lab-widget-card" id="quiz-widget-card">
+            <div class="widget-header">
+              <div class="widget-icon"><i data-lucide="award"></i></div>
+              <h3>Interactive Quiz Widget</h3>
+              <span class="widget-badge sky">Live Demo</span>
+            </div>
+            
+            <div class="quiz-container">
+              <!-- Welcome screen -->
+              <div class="quiz-screen" id="quizWelcomeScreen">
+                <h4 class="quiz-title">Test Your AI/ML & Core Knowledge!</h4>
+                <p>Play a quick 3-question revision quiz representing the platform that won 3rd place in the GDG Hackathon.</p>
+                <button class="btn btn-primary font-semibold" id="btnStartQuiz">Start Quiz</button>
+              </div>
+
+              <!-- Question screen -->
+              <div class="quiz-screen hidden" id="quizQuestionScreen">
+                <div class="quiz-progress-bar-container">
+                  <div class="quiz-progress-fill" id="quizProgressFill"></div>
+                </div>
+                <div class="quiz-question-meta">
+                  <span id="quizQuestionNum">Question 1 of 3</span>
+                  <span id="quizScoreText">Score: 0</span>
+                </div>
+                <h4 class="quiz-question-title" id="quizQuestionTitle">What does SVM stand for in Machine Learning?</h4>
+                <div class="quiz-options-list" id="quizOptionsList">
+                  <!-- Generated by script -->
+                </div>
+                <div class="quiz-feedback-box hidden" id="quizFeedbackBox">
+                  <i data-lucide="info" class="feedback-icon"></i>
+                  <span id="quizFeedbackText">Incorrect.</span>
+                </div>
+                <button class="btn btn-secondary hidden" id="btnNextQuiz">Next Question</button>
+              </div>
+
+              <!-- Complete screen -->
+              <div class="quiz-screen hidden" id="quizCompleteScreen">
+                <div class="quiz-success-icon"><i data-lucide="award"></i></div>
+                <h4 class="quiz-title">Quiz Completed!</h4>
+                <p>Your final score is <strong id="quizFinalScore">0/30</strong></p>
+                <div class="score-evaluation" id="quizScoreEval">Great effort!</div>
+                <button class="btn btn-primary" id="btnResetQuiz">Play Again</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Widget 2: Study Productivity Planner -->
+          <div class="lab-widget-card" id="study-dashboard-anchor">
+            <div class="widget-header">
+              <div class="widget-icon"><i data-lucide="activity"></i></div>
+              <h3>Productivity Dashboard</h3>
+              <span class="widget-badge sky">Live Analytics</span>
+            </div>
+            
+            <div class="dashboard-widget-container">
+              <!-- Stat dials -->
+              <div class="dashboard-dials">
+                <div class="dial-item">
+                  <svg class="progress-ring" width="100" height="100">
+                    <circle class="progress-ring-circle-bg" stroke="#f1f5f9" stroke-width="8" fill="transparent" r="40" cx="50" cy="50"/>
+                    <circle class="progress-ring-circle" id="studyRing" stroke="#0ea5e9" stroke-width="8" stroke-dasharray="251.2" stroke-dashoffset="251.2" fill="transparent" r="40" cx="50" cy="50"/>
+                  </svg>
+                  <div class="dial-content">
+                    <span class="dial-num" id="studyDialNum">75%</span>
+                    <span class="dial-label">Focus Done</span>
+                  </div>
+                </div>
+                
+                <div class="dial-item">
+                  <svg class="progress-ring" width="100" height="100">
+                    <circle class="progress-ring-circle-bg" stroke="#f1f5f9" stroke-width="8" fill="transparent" r="40" cx="50" cy="50"/>
+                    <circle class="progress-ring-circle" id="subjectRing" stroke="#38bdf8" stroke-width="8" stroke-dasharray="251.2" stroke-dashoffset="251.2" fill="transparent" r="40" cx="50" cy="50"/>
+                  </svg>
+                  <div class="dial-content">
+                    <span class="dial-num" id="subjectDialNum">4/5</span>
+                    <span class="dial-label">Subjects</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Interactive planner control panel -->
+              <div class="dashboard-controls">
+                <div class="dashboard-title-row">
+                  <h4>Daily Tasks Checklist</h4>
+                  <button class="btn-dashboard-action" id="btnAddTask"><i data-lucide="plus-circle"></i> Add Task</button>
+                </div>
+                
+                <ul class="dashboard-tasks-list" id="dashboardTasksList">
+                  <!-- Generated by script -->
+                </ul>
+                
+                <div class="dashboard-stats-footer">
+                  <div class="footer-stat">
+                    <span>Total Study Hours:</span>
+                    <strong id="studyHoursText">6.5 hrs</strong>
+                  </div>
+                  <div class="footer-stat">
+                    <span>Productivity Level:</span>
+                    <span class="badge sky" id="productivityLevelBadge">Excellent</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Achievements -->
+    <section class="achievements-section" id="achievements">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-tagline">Key Milestones</span>
+          <h2 class="section-title">Experience & Achievements</h2>
+        </div>
+        
+        <div class="milestones-grid">
+          <!-- Hackathon -->
+          <div class="milestone-card">
+            <div class="milestone-icon"><i data-lucide="award"></i></div>
+            <div class="milestone-content">
+              <span class="milestone-tag">Competition</span>
+              <h3>3rd Place - GDG BMSCE Hackathon</h3>
+              <p class="milestone-date">Google Developer Group • Inter-College Hackathon</p>
+              <p class="milestone-desc">Developed an innovative interactive quiz and revision platform to optimize student learning and subject tracking under high pressure and rapid development guidelines.</p>
+            </div>
+          </div>
+
+          <!-- Deloitte -->
+          <div class="milestone-card">
+            <div class="milestone-icon"><i data-lucide="briefcase"></i></div>
+            <div class="milestone-content">
+              <span class="milestone-tag">Internship</span>
+              <h3>Deloitte Virtual Internship</h3>
+              <p class="milestone-date">Deloitte Technology Consulting Program</p>
+              <p class="milestone-desc">Completed simulated client engagements, consulting frameworks, and analytics analysis for tech transformation projects.</p>
+            </div>
+          </div>
+
+          <!-- Workshops -->
+          <div class="milestone-card">
+            <div class="milestone-icon"><i data-lucide="book-open"></i></div>
+            <div class="milestone-content">
+              <span class="milestone-tag">Certification</span>
+              <h3>AI & ML Workshops & Seminars</h3>
+              <p class="milestone-date">Professional Learning Programs</p>
+              <p class="milestone-desc">Engaged in intensive hands-on workshops covering modern deep-learning paradigms, supervised models, data pipelines, and intelligent system integrations.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+      <div class="section-container">
+        <div class="contact-grid">
+          <!-- Contact Left info -->
+          <div class="contact-info-panel">
+            <span class="section-tagline">Get In Touch</span>
+            <h2 class="section-title">Let's build something intelligent.</h2>
+            <p>I am seeking internship and collaboration opportunities in AI, ML, Data Analytics, or Full Stack Development. Reach out through the form or direct coordinates.</p>
+            
+            <div class="contact-direct-channels">
+              <div class="channel-card">
+                <div class="channel-icon"><i data-lucide="mail"></i></div>
+                <div>
+                  <h4>Email</h4>
+                  <a href="mailto:chittarad06@gmail.com">chittarad06@gmail.com</a>
+                </div>
+              </div>
+              
+              <div class="channel-card">
+                <div class="channel-icon"><i data-lucide="phone"></i></div>
+                <div>
+                  <h4>Phone</h4>
+                  <a href="tel:+918073214415">+91 8073214415</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Contact Right Form -->
+          <div class="contact-form-panel">
+            <form id="contactForm" onsubmit="event.preventDefault(); submitContactForm();">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contactName">Your Name</label>
+                  <input type="text" id="contactName" required placeholder="John Doe">
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contactEmail">Your Email</label>
+                  <input type="email" id="contactEmail" required placeholder="john@example.com">
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contactMessage">Message</label>
+                  <textarea id="contactMessage" required rows="5" placeholder="Let's collaborate on..."></textarea>
+                </div>
+              </div>
+              
+              <button type="submit" class="btn btn-primary w-full" id="btnSubmitForm">
+                <span>Send Message</span>
+                <i data-lucide="send"></i>
+              </button>
+            </form>
+            
+            <!-- Success Message Toast/Popup -->
+            <div class="form-success-alert hidden" id="contactFormSuccess">
+              <div class="success-icon"><i data-lucide="check-circle-2"></i></div>
+              <div class="success-details">
+                <h4>Message Sent Successfully!</h4>
+                <p>Thank you for reaching out, Chittara will get back to you shortly.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-left">
+        <p class="copyright">&copy; 2026 Chittara D. All rights reserved.</p>
+      </div>
+      <div class="footer-right">
+        <a href="mailto:chittarad06@gmail.com" class="social-icon" aria-label="Email"><i data-lucide="mail"></i></a>
+        <a href="tel:+918073214415" class="social-icon" aria-label="Phone"><i data-lucide="phone"></i></a>
+        <a href="#" class="social-icon" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+        <a href="https://github.com/chittarad06-cell" class="social-icon" aria-label="GitHub"><i data-lucide="github"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script File -->
+  <script src="script.js"></script>
+</body>
+</html>
